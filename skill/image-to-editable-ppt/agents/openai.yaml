@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片重绘为可编辑 PPT"
+  short_description: "将流程图与科研图片重绘成原生可编辑 PPT，保留热图、色棒、曲线和连接关系"
+  default_prompt: "使用 $image-to-editable-ppt 将这张参考图重绘为原生可编辑 PPT，并导出预览检查排版。"
